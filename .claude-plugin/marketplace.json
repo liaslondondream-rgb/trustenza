@@ -2,7 +2,8 @@
   "name": "trustenza",
   "description": "Scam checks from TrustEnza.",
   "owner": {
-    "name": "TrustEnza (LIASDREAM LTD)"
+    "name": "TrustEnza (LIASDREAM LTD)",
+    "email": "contact@liasdreamgroup.com"
   },
   "plugins": [
     {

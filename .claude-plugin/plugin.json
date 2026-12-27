@@ -5,7 +5,8 @@
   "description": "Checks suspicious messages, links, invoices and offers, and gives a clear verdict and next step in any language.",
   "author": {
     "name": "TrustEnza (LIASDREAM LTD)",
-    "url": "https://trustenza.co.uk"
+    "email": "contact@liasdreamgroup.com",
+    "url": "https://liasdreamgroup.com"
   },
   "license": "MIT",
   "keywords": [

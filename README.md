@@ -69,8 +69,8 @@ Contacts cover the UK, US, Romania and Moldova so far, with general advice for t
 
 ## Support
 
-Wrong verdict, outdated contact or security problem? Open an issue in this repository. Issues are public, so remove names, contact details, codes and account numbers first. TrustEnza's own privacy notice for its website and bots is at [trustenza.co.uk/privacy](https://trustenza.co.uk/privacy); this plugin does not use them.
+Wrong verdict, outdated contact or security problem? Write to [contact@liasdreamgroup.com](mailto:contact@liasdreamgroup.com) or open an issue in this repository. Issues are public, so remove names, contact details, codes and account numbers first. TrustEnza's own privacy notice for its website and bots is at [trustenza.co.uk/privacy](https://trustenza.co.uk/privacy); this plugin does not use them.
 
 ## About
 
-Made by [TrustEnza](https://trustenza.co.uk), a product of LIASDREAM LTD (company no. 15752451), London, UK. MIT licence, see `LICENSE`. The TrustEnza name and logo are not included in the licence. Names of other companies are used only to identify them and to illustrate imitations. No endorsement is implied.
+Made by [TrustEnza](https://trustenza.co.uk), a product of LIASDREAM LTD (company no. 15752451), London, UK, part of [Lias Dream Group](https://liasdreamgroup.com). MIT licence, see `LICENSE`. The TrustEnza name and logo are not included in the licence. Names of other companies are used only to identify them and to illustrate imitations. No endorsement is implied.
