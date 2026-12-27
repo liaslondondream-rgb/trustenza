@@ -1,0 +1,14 @@
+{
+  "name": "trustenza",
+  "description": "Scam checks from TrustEnza.",
+  "owner": {
+    "name": "TrustEnza (LIASDREAM LTD)"
+  },
+  "plugins": [
+    {
+      "name": "trustenza",
+      "source": "./",
+      "description": "Checks suspicious messages, links, invoices and offers, and gives a clear verdict and next step in any language."
+    }
+  ]
+}

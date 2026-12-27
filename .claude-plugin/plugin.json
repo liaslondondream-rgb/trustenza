@@ -1,0 +1,19 @@
+{
+  "name": "trustenza",
+  "displayName": "TrustEnza Scam Check",
+  "version": "0.3.8",
+  "description": "Checks suspicious messages, links, invoices and offers, and gives a clear verdict and next step in any language.",
+  "author": {
+    "name": "TrustEnza (LIASDREAM LTD)",
+    "url": "https://trustenza.co.uk"
+  },
+  "license": "MIT",
+  "keywords": [
+    "scam",
+    "fraud",
+    "phishing",
+    "safety",
+    "consumer"
+  ],
+  "homepage": "https://trustenza.co.uk"
+}

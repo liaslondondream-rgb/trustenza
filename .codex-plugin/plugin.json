@@ -1,0 +1,41 @@
+{
+  "name": "trustenza",
+  "version": "0.3.8",
+  "description": "Checks suspicious messages, links, invoices and offers, and gives a clear verdict and next step in any language.",
+  "author": {
+    "name": "TrustEnza (LIASDREAM LTD)",
+    "url": "https://trustenza.co.uk"
+  },
+  "homepage": "https://trustenza.co.uk",
+  "license": "MIT",
+  "keywords": [
+    "scam",
+    "fraud",
+    "phishing",
+    "safety",
+    "consumer"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "TrustEnza Scam Check",
+    "shortDescription": "Check suspicious messages",
+    "longDescription": "Paste a suspicious message, link, invoice, job offer or seller. Get one of four clear levels, the reasons, and what to do first, in your own language. If you have already paid or shared a code, it starts with the first steps. General information, not legal or financial advice. It can be wrong.",
+    "developerName": "LIASDREAM LTD",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ],
+    "websiteURL": "https://trustenza.co.uk",
+    "supportURL": "https://trustenza.co.uk",
+    "privacyPolicyURL": "https://trustenza.co.uk/privacy",
+    "termsOfServiceURL": "https://trustenza.co.uk/terms",
+    "defaultPrompt": [
+      "Is this message a scam?",
+      "I shared a bank code. What do I do now?",
+      "Check this link before I open it"
+    ],
+    "brandColor": "#1A1A1A",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}
