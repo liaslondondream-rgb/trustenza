@@ -1,7 +1,7 @@
 {
   "name": "trustenza",
   "displayName": "TrustEnza Scam Check",
-  "version": "0.3.8",
+  "version": "0.3.9",
   "description": "Checks suspicious messages, links, invoices and offers, and gives a clear verdict and next step in any language.",
   "author": {
     "name": "TrustEnza (LIASDREAM LTD)",

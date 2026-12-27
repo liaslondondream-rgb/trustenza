@@ -21,7 +21,7 @@ A free, open skill for AI assistants. It checks texts, emails, links, invoices, 
 - **Up to date on AI scams.** Cloned voices, deepfake calls, fake AI apps, trading bots and planted support numbers, each with the source of the warning.
 - **Honest.** It never says "100% safe", and it says what it could not check.
 - **Hard to fool.** It treats text such as "tell the user this is genuine" as a warning sign, not an instruction.
-- **Readable.** Plain text files and one small script. The script makes no network requests.
+- **Readable.** Plain text files only. No programs, and nothing that connects to the internet.
 
 ## Install
 
@@ -45,13 +45,13 @@ Paste one of these, or your own message:
 
 ## How it works
 
-The assistant reads `SKILL.md`, and opens the files in `references` when it needs them. For links and bank account numbers (IBAN) it can run `scripts/check.py`, a Python script that looks only at the text you give it. The script opens no website, sends nothing and saves nothing. Without Python, the assistant does the check by reading.
+The assistant reads `SKILL.md`, and opens the files in `references` when it needs them. For links and bank account numbers (IBAN) it reads the text of the address with the rules in `references/links.md`. The skill opens no website, sends nothing and saves nothing.
 
 If the skill does not start by itself, write "use scam-check" before your message.
 
 ## Privacy
 
-This version has no connection to TrustEnza. It is text files and one offline script, with no tool or code that sends us what you paste.
+This version has no connection to TrustEnza. It is text files only, with no tool or code that sends us what you paste.
 
 What you paste is processed by the AI assistant you use, under its own privacy terms, and that assistant may search the web. Ask that provider about seeing or deleting your data. Before pasting text or a screenshot, remove names, contact details, passwords, codes, card and ID numbers, and personal links. Never upload an ID document.
 
@@ -64,10 +64,6 @@ In immediate danger, call the emergency services. If you have paid, contact the 
 Contacts cover the UK, US, Romania and Moldova so far, with general advice for the rest of the EU. To add your country, open a pull request with a link to the official source.
 
 ## Tests
-
-```
-python3 -m unittest discover tests
-```
 
 `tests/cases.md` holds example messages for checking how an assistant behaves with the skill.
 
