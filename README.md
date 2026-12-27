@@ -27,12 +27,12 @@ A free, open skill for AI assistants. It checks texts, emails, links, invoices, 
 
 | Assistant | How |
 |---|---|
-| **Claude** (web, desktop) | Download `trustenza-plugin.zip` from Releases. Open claude.ai/customize/skills/yours, choose Add, then Upload plugin |
+| **Claude** (web, desktop) | Download [trustenza-plugin.zip](https://github.com/liaslondondream-rgb/trustenza/raw/downloads/trustenza-plugin.zip). Open claude.ai/customize/skills/yours, choose Add, then Upload plugin |
 | **Claude Code** | `/plugin marketplace add liaslondondream-rgb/trustenza` then `/plugin install trustenza@trustenza` |
 | **Codex, Gemini CLI, Cursor, Copilot and others** | `npx skills add liaslondondream-rgb/trustenza` |
-| **Gemini app** | Download `scam-check-skill.zip`. Open gemini.google.com, Customize, Skills, Create, and upload it |
-| **ChatGPT** (web) | Download `trustenza-plugin.zip`. Open Plugins and choose Add ZIP file, where your plan shows it |
-| **Grok** | Download `scam-check-skill.zip`. Open grok.com/skills and upload it |
+| **Gemini app** | Download [scam-check-skill.zip](https://github.com/liaslondondream-rgb/trustenza/raw/downloads/scam-check-skill.zip). Open gemini.google.com, Customize, Skills, Create, and upload it |
+| **ChatGPT** (web) | Download [trustenza-plugin.zip](https://github.com/liaslondondream-rgb/trustenza/raw/downloads/trustenza-plugin.zip). Open Plugins and choose Add ZIP file, where your plan shows it |
+| **Grok** | Download [scam-check-skill.zip](https://github.com/liaslondondream-rgb/trustenza/raw/downloads/scam-check-skill.zip). Open grok.com/skills and upload it |
 | **Any other AI** | Paste the contents of `SKILL.md` at the start of a chat |
 
 ## Try it
