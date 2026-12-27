@@ -1,6 +1,6 @@
 {
   "name": "trustenza",
-  "version": "0.3.9",
+  "version": "0.3.10",
   "description": "Checks suspicious messages, links, invoices and offers, and gives a clear verdict and next step in any language.",
   "author": {
     "name": "TrustEnza (LIASDREAM LTD)",
@@ -27,7 +27,7 @@
       "Read"
     ],
     "websiteURL": "https://trustenza.co.uk",
-    "supportURL": "https://trustenza.co.uk",
+    "supportURL": "https://trustenza.co.uk/#ask",
     "privacyPolicyURL": "https://trustenza.co.uk/privacy",
     "termsOfServiceURL": "https://trustenza.co.uk/terms",
     "defaultPrompt": [

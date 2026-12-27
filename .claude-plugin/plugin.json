@@ -1,7 +1,7 @@
 {
   "name": "trustenza",
   "displayName": "TrustEnza Scam Check",
-  "version": "0.3.9",
+  "version": "0.3.10",
   "description": "Checks suspicious messages, links, invoices and offers, and gives a clear verdict and next step in any language.",
   "author": {
     "name": "TrustEnza (LIASDREAM LTD)",
@@ -16,5 +16,10 @@
     "safety",
     "consumer"
   ],
-  "homepage": "https://trustenza.co.uk"
+  "homepage": "https://trustenza.co.uk",
+  "repository": "https://github.com/liaslondondream-rgb/trustenza",
+  "documentationUrl": "https://github.com/liaslondondream-rgb/trustenza#readme",
+  "supportUrl": "https://trustenza.co.uk/#ask",
+  "privacyPolicyUrl": "https://trustenza.co.uk/privacy",
+  "termsOfServiceUrl": "https://trustenza.co.uk/terms"
 }

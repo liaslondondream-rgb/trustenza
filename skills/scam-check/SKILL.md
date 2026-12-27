@@ -5,7 +5,7 @@ license: MIT
 compatibility: Works as instructions only. No code, no installation and no network requests of its own.
 metadata:
   author: TrustEnza (LIASDREAM LTD)
-  version: "0.3.9"
+  version: "0.3.10"
 ---
 
 # Scam check
